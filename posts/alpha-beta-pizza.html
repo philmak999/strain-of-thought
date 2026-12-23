@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How to read alpha and beta diversity in a microbiome paper | Strain of Thought</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="These two measures appear in almost every microbiome study, and they answer different questions.">
+<meta property="og:title" content="How to read alpha and beta diversity in a microbiome paper | Strain of Thought"><meta property="og:description" content="These two measures appear in almost every microbiome study, and they answer different questions.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%238f1230'/%3E%3Ccircle cx='16' cy='16' r='6' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="../index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M12 6h16a11 11 0 0 1 0 22H17l-7 7v-7.300A11 11 0 0 1 12 6Z" fill="#8f1230"/><g fill="#f6d27a"><rect x="8" y="14" width="10" height="6" rx="3"/><rect x="20" y="14" width="10" height="6" rx="3"/></g></svg>Strain of Thought</a><nav aria-label="Main"><a href="../index.html" aria-current=page>Home</a><a href="../notes.html">Notes</a><a href="../publications.html">Publications</a><a href="../about.html">About</a></nav></header>
+<main id="main">
+<article class="post"><div class="ph"><p class="info c3"><span>Research methods</span></p><h1>How to read alpha and beta diversity in a microbiome paper</h1><p class="by"><b>By Philip Mak, PhD</b><time data-date="alpha-beta-pizza">December 23, 2026</time></p><p class="when">Based on research presented in January 2023 and published in 2025</p></div>
+<img class="feat" src="../images/ab.svg" alt="Illustration of two plates, one with mostly pizza and one with mostly burgers" width="1200" height="560">
+<div class="body">
+<p>Alpha and beta diversity are often reported together, and the difference between them is not obvious if you do not work with microbiome data. During my PhD, my supervisor explained it to me using food, and it is still the easiest example I know.</p>
+
+<h2>Alpha diversity</h2>
+<p>Alpha diversity describes the bacteria within one sample. If you think of a sample as one person's plate at a buffet, alpha diversity looks at how many different foods are on the plate and whether the portions are similar.</p>
+<p>The number of different foods is called richness, and how evenly they are distributed is called evenness. A plate with pizza, salad and spaghetti in equal amounts would have a higher evenness than a plate that is mostly pizza with a small amount of salad.</p>
+<p>In a paper, alpha diversity is usually shown as box plots with names such as Chao1, Shannon or Simpson. Chao1 estimates richness, while Shannon and Simpson take both richness and evenness into account.</p>
+
+<h2>Beta diversity</h2>
+<p>Beta diversity compares samples with each other. Going back to the buffet, imagine that everyone at one table chose mostly pizza and everyone at a second table chose mostly cheeseburgers. The plates at both tables could have the same number of foods, which would give the same alpha diversity, but the two tables clearly did not eat the same meal and this would show up as a difference in beta diversity.</p>
+<p>This is normally presented as a scatter plot where each dot is one sample, and samples with similar bacteria are located closer together. Groups that form separate clusters may have different communities, although this should be confirmed with a statistical test such as PERMANOVA because clusters can be misleading to the eye.</p>
+
+<h2>An example from our study</h2>
+<p>In our work with broiler chickens, we compared the cecal bacteria of males and females that were raised on three different feeding programs. At 28 days of age, there were no differences in alpha diversity between the sexes or the feeding programs (<i>P</i>&nbsp;&gt;&nbsp;.05).</p>
+<p>However, beta diversity was significantly different between the treatment groups (<i>P</i>&nbsp;&lt;&nbsp;.001).<sup><a href="#ref1" aria-label="Reference 1">1</a></sup> In terms of the buffet, the birds had a similar number of foods on their plates but they were not the same foods, and we would have missed this if we had only looked at alpha diversity.</p>
+<p>We were also able to compare males and females because the birds were separated by sex from the beginning of the trial.</p>
+<p>In the full study, sex had an effect on the abundance of four resistance genes.<sup><a href="#ref2" aria-label="Reference 2">2</a></sup> This was a small proportion of the genes that we identified, but many studies do not report the sex of the animals at all, and in those cases there is no way to know whether it had an influence.</p>
+
+<h2>What to look for when reading a paper</h2>
+<p>I would first check which type of diversity the authors are referring to, since a statement such as "diversity was reduced" could mean either one.</p>
+<p>The next step is to look for the statistical test and not rely on the figure alone. It is also important to remember that a difference in diversity does not tell you whether a community is healthier or less healthy; that conclusion needs other evidence, such as growth, disease or clinical outcomes. Finally, look at who was sampled, including their sex, age and diet, as all of these can influence the gut bacteria.</p>
+
+<section class="refs"><h2>References</h2><ol><li id="ref1">Mak PHW, Bean-Hodgins L, Kiarie EG, Lepp D, Diarra MS. Cecal microbiota profile of broiler chickens raised under different antimicrobial feeding programs. Presented at: International Poultry Scientific Forum; January 2023; Atlanta, GA.</li><li id="ref2">Mak PHW, Yin X, Clairmont L, et al. Cecal microbiome in broiler chicken related to antimicrobial feeding and bird's sex. <i>Can J Microbiol</i>. 2025;71:1-19. <a href="https://doi.org/10.1139/cjm-2024-0190">doi:10.1139/cjm-2024-0190</a></li></ol></section>
+<p class="tags">Tags: Microbiome, Statistics, Reading papers</p><section class="bio"><h2>About the author</h2><p>Philip Mak has a PhD in Animal Biosciences from the University of Guelph, where he studied antimicrobial resistance and alternatives to antibiotics in poultry with Agriculture and Agri-Food Canada. He is based in Markham, Ontario. You can find him on <a href="https://www.linkedin.com/in/philip-mak/">LinkedIn</a>.</p></section>
+<section class="rel"><h2>Related posts</h2><div><a href="resistance-genes-three-studies.html"><img src="../images/arg.svg" alt="" width="1200" height="560"><span>Do antibiotic-free chickens carry fewer resistance genes? Three studies compared</span></a><a href="probiotics-coccidiosis-evidence.html"><img src="../images/prob.svg" alt="" width="1200" height="560"><span>Probiotics for coccidiosis: why our result was different from the meta-analysis</span></a></div></section></div></article>
+</main>
+<footer><div><p><b>Strain of Thought</b><br>A blog by Philip H.W. Mak, PhD</p>
+<p><a href="mailto:phil.mak999@gmail.com">phil.mak999@gmail.com</a><br><a href="https://www.linkedin.com/in/philip-mak/">LinkedIn</a>, <a href="https://orcid.org/0000-0002-7961-4237">ORCID</a>, <a href="https://github.com/philmak999">GitHub</a></p>
+<p>The content on this site is for education and is not medical or veterinary advice. All posts are based on my own opinions and do not represent the views of any employer or institution.</p></div></footer>
+<script src="../post-dates.js"></script>
+
+</body>
+</html>
