@@ -2,7 +2,7 @@
 // GitHub checks the token on every request, so nobody can publish without write access to the repository.
 const OWNER = 'philmak999', REPO = 'strain-of-thought', BRANCH = 'main';
 const COLOURS = { 'Antimicrobial resistance': 'c1', 'Alternatives to antibiotics': 'c2', 'Research methods': 'c3', 'Study comparisons': 'c4' };
-const BIO = '<section class="bio"><h2>About the author</h2><p>Philip Mak has a PhD in Animal Biosciences from the University of Guelph, where he studied antimicrobial resistance and alternatives to antibiotics in poultry with Agriculture and Agri-Food Canada. He is based in Markham, Ontario. You can find him on <a href="https://www.linkedin.com/in/philip-mak/">LinkedIn</a>.</p></section>';
+const BIO = '<section class="bio"><h2>About the author</h2><p>Philip Mak has a PhD in Animal Biosciences from the University of Guelph, where he studied antimicrobial resistance and alternatives to antibiotics in poultry with Agriculture and Agri-Food Canada. He is based in Markham, Ontario.</p></section>';
 const $ = id => document.getElementById(id);
 let token = '', cards = [], picture = null, dirty = false;
 
