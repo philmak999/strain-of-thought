@@ -101,7 +101,7 @@ function postPage(d, home) {
 <meta name="description" content="${s}">
 <meta property="og:title" content="${t}"><meta property="og:description" content="${s}">
 ${part(/<link rel="icon"[^\n]*/)}
-<link rel="stylesheet" href="../style.css">
+${up(part(/<link rel="stylesheet"[^\n]*/))}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
