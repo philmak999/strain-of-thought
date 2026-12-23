@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Write | Strain of Thought</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%238f1230'/%3E%3Ccircle cx='16' cy='16' r='6' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M12 6h16a11 11 0 0 1 0 22H17l-7 7v-7.300A11 11 0 0 1 12 6Z" fill="#8f1230"/><g fill="#f6d27a"><rect x="8" y="14" width="10" height="6" rx="3"/><rect x="20" y="14" width="10" height="6" rx="3"/></g></svg>Strain of Thought</a><nav aria-label="Main"><a href="index.html">Home</a><a href="notes.html">Notes</a><a href="publications.html">Publications</a><a href="about.html">About</a></nav></header>
+<main id="main" class="adm">
+<section id="signin">
+<h1>Sign in</h1>
+<p>Only Philip can publish on this site. Sign in with a GitHub access token for this repository.</p>
+<form id="loginForm">
+<label for="user">GitHub username</label><input id="user" name="username" autocomplete="username" value="philmak999" readonly>
+<label for="token">Access token</label><input id="token" name="password" type="password" autocomplete="current-password" required spellcheck="false">
+<p class="msg" id="loginMsg" role="alert"></p>
+<button class="main">Sign in</button>
+</form>
+<details><summary>How to create a token</summary><ol>
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub's new token page</a> and give the token a name and an expiry date.</li>
+<li>Under Repository access, choose "Only select repositories", then <b>strain-of-thought</b>.</li>
+<li>Under Permissions, add <b>Contents</b> and set it to <b>Read and write</b>.</li>
+<li>Generate the token, copy it, and paste it here. Your browser can save it as a password.</li>
+</ol></details>
+</section>
+<section id="editor" hidden>
+<div class="top"><h1>Write</h1><button type="button" id="signout">Sign out</button></div>
+<form id="postForm">
+<fieldset class="kind"><legend>What are you writing?</legend><label><input type="radio" name="kind" value="post" checked> Blog post</label><label><input type="radio" name="kind" value="note"> Note</label></fieldset>
+<label for="title">Title</label><input id="title" required maxlength="140">
+<div data-post>
+<label for="dek">Summary</label><textarea id="dek" rows="2" maxlength="320" required></textarea><p class="hint">One or two sentences. This shows on the home page.</p>
+<label for="cat">Category</label><select id="cat"></select>
+<label for="pic">Picture</label><select id="pic"></select>
+<div id="up" hidden><label for="file">Picture file</label><input id="file" type="file" accept="image/jpeg,image/png,image/webp"><label for="alt">Picture description</label><input id="alt" maxlength="200"><p class="hint">Describe the picture for readers who can't see it.</p></div>
+</div>
+<label for="text">Text</label>
+<div class="tools" role="group" aria-label="Formatting"><button type="button" data-t="h">Heading</button><button type="button" data-t="b"><b>Bold</b></button><button type="button" data-t="i"><i>Italic</i></button><button type="button" data-t="l">List</button><button type="button" data-t="a">Link</button><button type="button" data-t="r" data-post>Reference</button></div>
+<textarea id="text" rows="18" required></textarea><p class="hint">Leave a blank line between paragraphs.</p>
+<div data-post>
+<label for="refs">References</label><textarea id="refs" rows="4"></textarea><p class="hint">One per line, in order. In the text, [1] links to the first one.</p>
+<label for="tags">Tags</label><input id="tags"><p class="hint">Separate tags with commas.</p>
+</div>
+<p class="msg" id="msg" role="status"></p>
+<div class="acts"><button class="main" id="publish">Publish</button><button type="button" id="preview">Preview</button></div>
+<p class="hint">Publishing puts this on the public site, dated today.</p>
+</form>
+<section id="out" hidden aria-label="Preview"></section>
+</section>
+</main>
+<footer><div><p><b>Strain of Thought</b><br>A blog by Philip H.W. Mak, PhD</p>
+<p><a href="mailto:phil.mak999@gmail.com">phil.mak999@gmail.com</a><br><a href="https://www.linkedin.com/in/philip-mak/">LinkedIn</a>, <a href="https://orcid.org/0000-0002-7961-4237">ORCID</a>, <a href="https://github.com/philmak999">GitHub</a><br><a href="admin.html">Sign in</a></p>
+<p>The content on this site is for education and is not medical or veterinary advice. All posts are based on my own opinions and do not represent the views of any employer or institution.</p></div></footer>
+<script src="admin.js"></script>
+</body>
+</html>

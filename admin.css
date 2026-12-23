@@ -1,0 +1,10 @@
+.adm{max-width:768px;margin:auto;padding:44px 24px 72px}[hidden]{display:none!important}
+.adm label,.adm legend{display:block;font:700 16px/1.4 "Schibsted Grotesk",system-ui,sans-serif;margin:22px 0 6px;padding:0}
+.adm input:not([type=radio],[type=file]),.adm textarea,.adm select{width:100%;min-height:46px;padding:10px 12px;font:17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:light-dark(#fff,#1f1936);border:1px solid var(--soft);border-radius:0}
+.adm textarea{resize:vertical}#text{font-family:Literata,Georgia,serif;font-size:18px;line-height:1.6}.adm input[readonly]{color:var(--soft)}.adm input[type=file]{font:16px "Schibsted Grotesk",system-ui,sans-serif}
+#signin{max-width:480px}.adm button{font-family:"Schibsted Grotesk",system-ui,sans-serif}.adm .main{background:var(--red);border-color:var(--red);color:#fff}.adm .main:hover{background:#6f0c24}.adm button:disabled{opacity:.6;cursor:wait}
+.adm details{margin-top:32px}.adm summary{cursor:pointer;font:700 16px/44px "Schibsted Grotesk",system-ui,sans-serif}
+.hint{font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif;color:var(--soft);margin:6px 0 0}.msg{font:600 16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;margin:18px 0}.msg:empty{margin:0;height:18px}.msg.bad{color:var(--link)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.kind{border:0;padding:0;margin:16px 0 0}.kind label{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0 24px 0 0;font-weight:500}.kind input{width:20px;height:20px;accent-color:var(--red)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}.tools button{border:1px solid var(--line);color:var(--ink);font-size:15px;font-weight:500;padding:0 14px}.acts{display:flex;gap:12px}
+#out{border-top:2px solid var(--ink);margin-top:44px}#out .ph,#out .body{padding-inline:0}#out .body{padding-bottom:0}
