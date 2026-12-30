@@ -1,6 +1,6 @@
 // The date each post went live. Change these to the day you upload the site, for example "January 5, 2027".
 const postDates = {
-  "bird-age-resistance-genes": "December 30, 2026",
+  "bird-age-resistance-genes": "December 12, 2026",
   "resistance-genes-three-studies": "April 16, 2025",
   "probiotics-coccidiosis-evidence": "March 12, 2026",
   "male-female-gut-bacteria": "May 22, 2026",
