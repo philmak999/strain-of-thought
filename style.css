@@ -83,3 +83,12 @@ footer a{color:#cfc9e2;text-decoration:none;display:flex;align-items:center;gap:
 .body figure p,.body .pubs p,.refs li,.body .tags{text-align:left;hyphens:manual}
 .me{border-radius:20px}
 .plot img{display:block;width:100%;height:auto;border:1px solid var(--line)}.plot>a{display:block}.plot .note{margin-top:12px}
+.zl{display:block;cursor:zoom-in}
+.zoom{width:min(1400px,94vw);max-width:none;max-height:94vh;max-height:94dvh;margin:auto;padding:16px;border:0;background:#fff;color:var(--ink);overflow:auto}
+.zoom::backdrop{background:rgba(36,28,61,.82)}
+.zoom .zs{overflow:auto;clear:both}
+.zoom img{display:block;width:auto;max-width:100%;height:auto;max-height:calc(94vh - 130px);margin:0 auto}
+.zoom p{margin:12px 0 0;font:600 16px/1.4 "Schibsted Grotesk",system-ui,sans-serif;text-align:center;hyphens:manual}
+.zoom p:empty{display:none}
+.zx{display:block;margin:0 0 12px auto;min-height:44px;padding:0 18px;border:1px solid var(--line);background:#fff;color:var(--ink);font-weight:600;font-size:16px;cursor:pointer}
+@media(max-width:760px){.zoom{padding:12px}.zoom img{max-width:none;width:820px;max-height:none}}

@@ -111,6 +111,7 @@ ${article(d, '../images/' + d.img, related)}
 </main>
 ${up(part(/<footer>[\s\S]*?<\/footer>/))}
 <script src="../post-dates.js"></script>
+<script src="../zoom.js"></script>
 </body>
 </html>
 `;
