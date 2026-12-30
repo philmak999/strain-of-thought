@@ -82,3 +82,4 @@ footer a{color:#cfc9e2;text-decoration:none;display:flex;align-items:center;gap:
 .body p,.bio p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3}
 .body figure p,.body .pubs p,.refs li,.body .tags{text-align:left;hyphens:manual}
 .me{border-radius:20px}
+.plot img{display:block;width:100%;height:auto;border:1px solid var(--line)}.plot>a{display:block}.plot .note{margin-top:12px}
