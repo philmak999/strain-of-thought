@@ -12,7 +12,7 @@ async function api(path, opts = {}) {
     r = await fetch('https://api.github.com/' + path, { ...opts, cache: 'no-store', headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + token } });
   } catch { throw new Error('GitHub could not be reached. Check your connection and try again.'); }
   if (r.ok) return r.json();
-  if (r.status === 401) throw new Error('GitHub did not accept this token. It may be mistyped or expired.');
+  if (r.status === 401) throw new Error('This password was not accepted. It may be mistyped or expired.');
   if (r.status === 403 || r.status === 404) throw new Error('This token cannot write to the strain-of-thought repository. Check that Contents is set to "Read and write".');
   if (r.status === 409 || r.status === 422) throw new Error('The site changed while you were publishing. Press Publish again.');
   throw new Error('GitHub returned an error (' + r.status + '). Try again in a few minutes.');
@@ -156,11 +156,11 @@ async function publish(d) {
 const say = (id, m, bad) => { $(id).textContent = m; $(id).classList.toggle('bad', !!bad); };
 $('loginForm').onsubmit = async e => {
   e.preventDefault();
-  const b = e.submitter || e.target.querySelector('button'); b.disabled = true; say('loginMsg', 'Checking with GitHub…');
+  const b = e.submitter || e.target.querySelector('button'); b.disabled = true; say('loginMsg', 'Signing in…');
   try {
     token = $('token').value.trim();
     const me = await api('user');
-    if (me.login.toLowerCase() !== OWNER) throw new Error('This token belongs to a different GitHub account.');
+    if (me.login.toLowerCase() !== OWNER) throw new Error('This password belongs to a different account.');
     if (!(await repo('')).permissions?.push) throw new Error('This account cannot write to the strain-of-thought repository.');
     const cats = readCards(await readFile('index.html', BRANCH));
     $('cat').replaceChildren(...cats.map(c => new Option(c)));

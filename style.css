@@ -78,3 +78,7 @@ footer a{color:#cfc9e2;text-decoration:none;display:flex;align-items:center;gap:
 .me{float:right;width:250px;height:auto;margin:6px 0 4px 32px!important}.about h2{clear:both}
 @media(max-width:620px){.me{float:none;display:block;width:200px;margin:24px 0 0!important}}
 @media(max-width:479px){.bio{flex-direction:column;gap:14px}}
+/* paragraphs line up on both sides; words may hyphenate so the gaps stay even */
+.body p,.bio p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3}
+.body figure p,.body .pubs p,.refs li,.body .tags{text-align:left;hyphens:manual}
+.me{border-radius:20px}
