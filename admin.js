@@ -2,7 +2,7 @@
 // GitHub checks the token on every request, so nobody can publish without write access to the repository.
 const OWNER = 'philmak999', REPO = 'strain-of-thought', BRANCH = 'main';
 const COLOURS = { 'Antimicrobial resistance': 'c1', 'Alternatives to antibiotics': 'c2', 'Research methods': 'c3', 'Study comparisons': 'c4' };
-const BIO = '<section class="bio"><h2>About the author</h2><p>Philip Mak has a PhD in Animal Biosciences from the University of Guelph, where he studied antimicrobial resistance and alternatives to antibiotics in poultry with Agriculture and Agri-Food Canada. He is based in Markham, Ontario.</p></section>';
+const BIO = '<section class="bio"><img src="@@images/philip-mak-small.jpg" alt="" width="256" height="256" loading="lazy"><div><h2>About the author</h2><p>Philip Mak has a PhD in Animal Biosciences from the University of Guelph, where he studied antimicrobial resistance and alternatives to antibiotics in poultry with Agriculture and Agri-Food Canada. He is based in Markham, Ontario.</p></div></section>';
 const $ = id => document.getElementById(id);
 let token = '', cards = [], picture = null, dirty = false;
 
@@ -83,7 +83,7 @@ const article = (d, img, related = '') => `<article class="post"><div class="ph"
 <img class="feat" src="${img}" alt="${esc(d.alt)}">
 <div class="body">
 ${blocks(d.text, d.refs.length)}
-${d.refs.length ? `<section class="refs"><h2>References</h2><ol>${d.refs.map((r, i) => `<li id="ref${i + 1}">${inline(r.replace(/^\d+\.\s+/, ''))}</li>`).join('')}</ol></section>\n` : ''}${d.tags.length ? `<p class="tags">Tags: ${esc(d.tags.join(', '))}</p>` : ''}${BIO}${related}</div></article>`;
+${d.refs.length ? `<section class="refs"><h2>References</h2><ol>${d.refs.map((r, i) => `<li id="ref${i + 1}">${inline(r.replace(/^\d+\.\s+/, ''))}</li>`).join('')}</ol></section>\n` : ''}${d.tags.length ? `<p class="tags">Tags: ${esc(d.tags.join(', '))}</p>` : ''}${BIO.replace('@@', img.startsWith('../') ? '../' : '')}${related}</div></article>`;
 const noteHtml = d => `<section class="short" id="note-${d.slug}"><h2>${inline(d.title)}</h2>${blocks(d.text, 0, 'h3')}</section>`;
 
 function postPage(d, home) {
